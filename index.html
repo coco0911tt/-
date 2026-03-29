@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+</head>
+<body>
+
+    <div class="todo-app">
+        <div class="title">张雨希的todolist</div>
+        <div class="todo-form">
+            <input class="todo-input" type="text" placeholder="sdd a todo">
+            <div class="todo-buttom">add todo</div>
+        </div>
+        <div class="item1">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            
+            <div class="del">删除</div>
+        </div>
+
+        <div class="item1">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            
+            <div class="del">删除</div>
+        </div>
+
+        <div class="item1">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            
+            <div class="del">删除</div>
+        </div>
+
+    </div>
+   
+    <style>
+        body{
+            background: linear-gradient(to right, rgb(196, 12, 168), blue);
+        }
+        .todo-app{
+            margin-top: 40px;
+            margin-left: 1%;
+            width: 98%;
+            height: 500px;
+            background-color: #ffff;
+            border-radius: 5px;
+            padding-top: 30px;
+            box-sizing: border-box;
+            padding-left: 40px;
+        }
+        .title{
+            font-size: 30px;
+            font-weight: 700;
+            text-align: center;
+            user-select: none;
+        }
+        .todo-form{
+            display: flex;
+            margin-left: 10%;
+
+        }
+        .todo-input{
+            border: 1px solid #dfe1e5;
+            outline: none;
+            width: 60%;
+            height: 50px;
+            border-radius: 20px 0 0 20px;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .todo-buttom{
+            line-height: 54px;
+            height: 54px;
+            width: 100px;
+            border-radius:0 20px 20px 0;
+            background: linear-gradient(to right, rgb(196, 12, 168), blue);
+            text-align:center;
+            color: rgb(255, 255, 255);
+            cursor:pointer;
+            user-select: none;
+
+        }
+        .item{
+            margin-top: 10px;
+             border: 1px solid #dfe1e5;
+             box-shadow: 0 4px 10px #dfe1e5;
+             width: 80%;
+             height: 40px;
+             line-height: 35px;
+             
+        }
+        .item1{
+             display: flex;
+             justify-content: space-between;
+             margin-top: 10px;
+             border: 1px solid #dfe1e5;
+             box-shadow: 0 4px 10px #dfe1e5;
+             width: 80%;
+             height: 40px;
+             line-height: 40px;
+             border-radius: 10px 10px 10px 10px;
+
+        }
+        .del{
+            margin-right: 10px;
+            color: red;
+        }
+        
+
+
+    </style>
+
+    
+
+
+</body>
+</html>
